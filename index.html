@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>萌宠快跑 · 山河之旅</title>
 <link rel="icon" href="data:,">
-<link rel="preload" as="script" href="./play.js?v=1c7fb906c534">
+<link rel="preload" as="script" href="./play.js?v=cb3ee8ef91cf">
 <style>
 *{box-sizing:border-box}html,body,#app{margin:0;height:100%;overflow:hidden;background:#091633;color:#fff;user-select:none;touch-action:none;font-family:"Microsoft YaHei",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 #app{position:fixed;inset:0;width:100%;height:100dvh;--top:max(14px,env(safe-area-inset-top));--low:max(8px,env(safe-area-inset-bottom));--gold:#ffe067;--blue:#68f9ff}
@@ -181,7 +181,7 @@ h1 span{color:#ffeb74;text-shadow:0 .045em #ff9719,0 .089em #e15b17,0 .13em #953
  }
  var slow=setTimeout(function(){show('网络较慢，可以继续等待或重新连接')},6000)
  var script=document.createElement('script')
- script.src='./play.js?v=1c7fb906c534'
+ script.src='./play.js?v=cb3ee8ef91cf'
  script.onload=function(){clearTimeout(slow);show('游戏没有启动，请用手机系统浏览器打开')}
  script.onerror=function(){clearTimeout(slow);show('游戏加载中断，请重新连接')}
  document.head.appendChild(script)
